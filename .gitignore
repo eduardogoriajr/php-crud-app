@@ -1,0 +1,17 @@
+# local database + optional local config
+database/*.sqlite
+database/*.sqlite-journal
+config/config.php
+
+# runtime uploads (keep the folder + its .htaccess)
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/.htaccess
+!public/uploads/cutie.png
+!public/uploads/hosh.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
